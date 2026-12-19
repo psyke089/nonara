@@ -40,3 +40,4 @@ google-services.json
 
 # Local scratch space
 tmp/
+.direnv/
